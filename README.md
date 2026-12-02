@@ -19,7 +19,7 @@ DUR 상충 검사 및 AI 기반 복약 상담 기능을 제공하는 애플리�
   <img src="https://img.shields.io/badge/iOS-TestFlight_설치-007AFF?style=for-the-badge&logo=apple&logoColor=white" width="320" height="48" alt="iOS TestFlight 설치">
 </a>
 
----
+
 
 ## 설치 방법
 
@@ -36,7 +36,7 @@ DUR 상충 검사 및 AI 기반 복약 상담 기능을 제공하는 애플리�
 2. iOS TestFlight 설치 버튼을 클릭합니다.
 3. 초대를 수락한 후 PillMate를 설치하고 실행합니다.
 
----
+
 
 ## 유의 사항
 
