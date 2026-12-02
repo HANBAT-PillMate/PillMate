@@ -32,7 +32,7 @@ DUR 상충 검사 및 AI 기반 복약 상담 기능을 제공하는 애플리�
 ### iOS
 
 1. App Store에서 [TestFlight](https://apps.apple.com/app/testflight/id899247664)를 설치합니다.
-2. iOS TestFlight 설치 버튼을 클릭합니다.
+2. iOS TestFlight 열기 버튼을 클릭합니다.
 3. 초대를 수락한 후 PillMate를 설치하고 실행합니다.
 
 <br>
